@@ -1,0 +1,6 @@
+Desenvolvedor Full Stack Júnior (exemplo fictício)
+Requisitos obrigatórios:
+HTML5, CSS3, JavaScript, React, Git e PostgreSQL.
+Conhecimento em Node.js e TypeScript.
+Diferenciais:
+Docker, AWS e Scrum.

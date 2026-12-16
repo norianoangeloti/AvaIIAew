@@ -1,0 +1,18 @@
+Alex Santos (exemplo fictício)
+alex@example.com | (21) 99999-0000
+
+Resumo profissional
+Desenvolvedor júnior focado em aplicações web, com conhecimentos em JavaScript, HTML, CSS, React e PostgreSQL. Busco oportunidades para desenvolver soluções úteis.
+
+Experiência profissional
+Assistente de suporte | Empresa Exemplo | 2024 - 2026
+Implementei rotinas de atendimento e organizei o registro de chamados. Colaborei com a equipe na resolução de problemas técnicos.
+
+Formação acadêmica
+Engenharia de Software — cursando desde 2025.
+
+Competências
+HTML, CSS, JavaScript, React, Git, PostgreSQL, Python, comunicação.
+
+Projetos
+Desenvolvi um painel web de organização de chamados com dados locais e interface responsiva.

@@ -1,0 +1,2 @@
+# Dependência opcional
+PDF.js 4.10.38 não está incluído neste ZIP. Execute `npm run pdf:install` (ou `INSTALAR_LEITOR_PDF.bat`) para copiar os arquivos da biblioteca e sua licença para este diretório. O aplicativo só importa essa biblioteca localmente quando um PDF é selecionado; não usa CDN nem envia o documento. Execute via `npm start` após a instalação. A leitura de TXT e texto colado não depende dessa biblioteca.
